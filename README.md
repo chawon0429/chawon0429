@@ -1,5 +1,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:3178C6&height=200&text=chawon0429&fontColor=ffffff&fontSize=50&fontAlignY=35)
-
+## Hi there 👋
+- 🏫덕성여대 디지털소프트웨어공학부(25학번)
+- 🦁멋쟁이사자처럼 14기 프론트엔드 아기사자
 <!--
 **chawon0429/chawon0429** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
