@@ -1,4 +1,3 @@
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:3178C6&height=200&text=chawon0429&fontColor=ffffff&fontSize=50&fontAlignY=35)
 ## Hi there 👋
 - 🏫덕성여대 디지털소프트웨어공학부(25학번)
 - 🦁멋쟁이사자처럼 14기 프론트엔드 아기사자
@@ -32,4 +31,4 @@ Here are some ideas to get you started:
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chawon0429&layout=compact&hide_border=true" height="170">
 </div>
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:61DAFB,100:3178C6&height=120&section=footer)
+
