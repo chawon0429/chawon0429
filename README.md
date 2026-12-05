@@ -27,8 +27,8 @@ Here are some ideas to get you started:
 ## 📊 Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=chawon0429&show_icons=true&include_all_commits=true&hide_border=true" height="170">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=chawon0429&layout=compact&hide_border=true" height="170">
+  <img src="https://github-stats-extended.vercel.app/api?username=chawon0429&show_icons=true&hide_border=true" height="170">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=chawon0429&layout=compact&hide_border=true" height="170">
 </div>
 
 
