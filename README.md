@@ -1,6 +1,7 @@
 ## Hi there 👋
 - 🏫덕성여대 디지털소프트웨어공학부(25학번)
 - 🦁멋쟁이사자처럼 14기 프론트엔드 아기사자
+- 🦁멋쟁이사자처럼 15기 프론트엔드 운영진
 <!--
 **chawon0429/chawon0429** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
